@@ -1,4 +1,4 @@
-# PlayVault – Plataforma de Distribuição Digital de Jogos
+# Plataforma de Distribuição Digital de Jogos
 
 **Autor:** Nícolas Henrique de Freitas França – 2024009785
 **Disciplina:** ECOT11A – Laboratório de Engenharia de Software I (UNIFEI) – Prof. Edvard
