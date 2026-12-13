@@ -8,7 +8,7 @@ MVP de uma plataforma de jogos digitais online: cadastro/login com confirmação
 
 ## Como executar localmente
 Não precisa de servidor nem instalação.
-1. `git clone [<URL-DO-REPOSITORIO>](https://github.com/nicolasHFF/ENGSoftware)`
+1. `git clone (https://github.com/nicolasHFF/ENGSoftware)`
 2. Abra o arquivo `index.html` no navegador (Chrome, Firefox ou Edge).
 
 ## Execução online (GitHub Pages)
