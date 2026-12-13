@@ -12,7 +12,7 @@ Não precisa de servidor nem instalação.
 2. Abra o arquivo `index.html` no navegador (Chrome, Firefox ou Edge).
 
 ## Execução online (GitHub Pages)
-Settings → Pages → Branch `main` / pasta `/ (root)`. O site ficará em `https://<usuario>.github.io/<repositorio>/`.
+Copie e cole isso na barra de pesquisa `(https://nicolashff.github.io/ENGSoftware/)`.
 
 ## Como testar
 1. Cadastre-se (informe data de nascimento) e faça login; o código de confirmação aparece na tela.
