@@ -1,7 +1,7 @@
 # Plataforma de Distribuição Digital de Jogos
 
 **Autor:** Nícolas Henrique de Freitas França – 2024009785
-**Disciplina:** ECOT11A – Laboratório de Engenharia de Software I (UNIFEI) – Prof. Edvard
+**Disciplina:** ECOT11A – Laboratório de Engenharia de Software
 
 ## Descrição
 MVP de uma plataforma de jogos digitais online: cadastro/login com confirmação por e-mail simulada, loja por gênero, página do jogo, carrinho, pagamento simulado (Cartão, Pix, Boleto) com limite de 5 minutos, histórico de compras, biblioteca (ordem alfabética, favoritos, baixar/iniciar/desinstalar), avaliações de 0 a 10, restrição por classificação indicativa e reembolso (< 4 h jogadas e < 2 meses).
